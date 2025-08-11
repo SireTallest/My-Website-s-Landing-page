@@ -36,8 +36,8 @@
                 passion for creating innovative solutions. Explore my projects and skills below.
             </p>
             <div class="btn-box">
-                <button class="btn-1">Hire Me</button>
-                <button class="btn-2">Experience</button>
+                <a href="#contact"><button class="btn-1">Hire Me</button></a>
+                <a href="#experience"><button class="btn-2">Experience</button></a>
             </div>
         </div>
         <div class="img-box">
@@ -45,7 +45,7 @@
         </div>
     </section>
 
-    <section class="about">
+    <section class="about" id="about">
         <div class="about-img">
             <img src="images/wallpaper.jpg" alt="">
         </div>
@@ -68,9 +68,12 @@
         </div>
     </section>
 
-    <section class="contact-form">
+    <section class="contact-form" id="contact">
         <h2 class="contact-me">Contact <span>Me</span></h2>
-        <form action="#">
+        
+        <!-- In this form section, replace  YOUR-FORM-ID-ON-FORMSPREE with the actual ID you set after registering on https://formspree.io/register-->
+        
+        <form action="https://formspree.io/f/YOUR-FORM-ID-ON-FORMSPREE" method="POST">
             <div class="input-box">
                 <input type="text" placeholder="Full Name">
                 <input type="email" placeholder="Email">
@@ -98,7 +101,7 @@
             <li><a href="#">Services</a></li>
             <li><a href="#">Portfolio</a></li>
             <li><a href="#">Blog</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="#contact">Contact</a></li>
             <li><a href="#">Privacy Policy</a></li>
         </ul>
         <p>&copy; 2025 Abdulbaki || All rights reserved.</p>
